@@ -11,7 +11,7 @@ Name | GitHub
 
 # Project. 마켓칼리
 
-## 기술스택
+### 기술스택
 - HTML
 - CSS
 - Javascript
