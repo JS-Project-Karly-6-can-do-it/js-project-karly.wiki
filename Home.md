@@ -12,10 +12,7 @@ Name | GitHub
 # Project. 마켓칼리
 
 ### 기술스택
-- HTML
-- CSS
-- Javascript
-
+![tailwindcss-icon](https://github.com/GwonH/project-taing/assets/130988491/276535d3-2164-47df-8990-3c07aac006eb) <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white"> <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white"> <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white"> <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white">
 ### 요구사항
 - 슬라이드가 필요한 ui에서는 [**[swiper.js](https://swiperjs.com/)**](https://swiperjs.com/)를 사용해주세요.
     - 각 슬라이드를 데이터로 받아 동적으로 렌더링 되도록 만들어주세요.
